@@ -1,0 +1,6 @@
+README.md
+SIEM Log Monitoring Project
+Objective: Investigate failed login attempts using log analysis.
+Tools: Splunk
+Findings: Multiple failed login attempts detected from a single IP address.
+Recommendation: Block suspicious IP and enforce account lockout policy.
